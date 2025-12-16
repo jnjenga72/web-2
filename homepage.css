@@ -1,0 +1,55 @@
+body {
+    background-color: burlywood;
+}
+img {
+    width: 390px;
+    height: 275px;
+    border-radius: 50px;
+    border-color: black;
+    
+}
+img:hover{
+
+   transition-delay: .5s;
+    transform: scale(150%);
+    transition: ease-in-out;
+    transition: 0.5s;
+    image-orientation: 90deg;
+}
+.products, img, label,h2 {
+
+    text-align: center;
+}
+
+    
+button{
+    width: 100px;
+    height: 20px;
+    border-radius: 50px;
+    background-color: aqua;
+    box-sizing: border-box;
+}
+button:hover{
+    background-color: brown;
+    color: aliceblue;
+    width: 105px ;
+    height: 30px;
+    transition: 0.25s;
+    border-radius: 50px;
+    align-content: center;
+}
+button:active{
+     background-color: brown;
+     color: aliceblue;
+}
+label{
+    font: bold;
+    font-size: 32px;
+}
+.image-container{
+
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 250px;
+}
+
